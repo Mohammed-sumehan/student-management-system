@@ -1,0 +1,12 @@
+# Copy this file to "application-local.properties" in the project root
+# (or "src/main/resources/application-local.properties" if running outside the project root)
+# and fill in your local MySQL credentials.
+# Both paths are ignored by Git.
+
+spring.datasource.url=jdbc:mysql://localhost:3306/student_management
+spring.datasource.username=your_mysql_username
+spring.datasource.password=your_mysql_password
+
+# Keep "validate" after running database/schema.sql, or switch to "update" for local auto-DDL:
+# spring.jpa.hibernate.ddl-auto=update
+# server.port=8080
